@@ -1,0 +1,95 @@
+form{
+     width: 30%;
+    height: 300px;
+    border: 1px solid black;
+    margin: 0 auto;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    padding: 40px;
+    background-color:#01b0ab;
+    gap: 10px;
+    align-items: center;
+
+}
+div{
+    display: flex;
+}
+
+
+.user-icon{
+    width: 40px;
+    border-radius: 50%;
+   height: 50px;
+   background:url(./user.png);
+   background-size: cover;
+   background-position: center;
+   border: 1px solid black; 
+   background-color: white;
+
+
+
+}
+
+.items{
+
+    height: 150px;
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    margin-bottom: 1px 20%;
+    border-radius: 20%;
+    width: 70%;
+    
+}
+.fd{
+   height: 150px;
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    border-radius:20% ; 
+    width: 70%;
+}
+.lock-icon{
+    width: 40px;
+    border-radius: 50%;
+   height: 50px;
+   background:url(./lock.png);
+   background-size: cover;
+   background-position: center;
+   border: 1px solid black; 
+   background-color: white;
+
+}
+.list{
+    height: 150px;
+    display: flex;
+    gap: 10px;
+    justify-content: center; 
+}
+.log-in-icon{
+     width: 40px;
+    border-radius: 50%;
+   height: 50px;
+   background:url(./log-in.png);
+   background-size: cover;
+   background-position: center;
+   border: 1px solid black;
+   background-color: white;
+
+}
+button{
+    color: aquamarine;
+    width: 70%;
+    border-radius: 20%;
+}
+input{
+    border-radius: 30%;
+    width: 30%;
+
+
+}
+body{
+    justify-content: center;
+    align-items: center;
+}
